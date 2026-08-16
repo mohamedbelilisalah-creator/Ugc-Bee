@@ -1,0 +1,52 @@
+club_slug,surname_fr,name_fr,name_ar,number,position,active
+mc-alger,Zeghba,Moustapha Zeghba,مصطفى زغبة,16,GK,true
+mc-alger,Abdellaoui,Ayoub Abdellaoui,أيوب عبد اللاوي,5,DF,true
+mc-alger,Bendebka,Sofiane Bendebka,سفيان بن دبكة,14,MF,true
+mc-alger,Benkhemassa,Mohamed Benkhemassa,محمد بن خماسة,8,MF,true
+mc-alger,Belaïli,Youcef Belaïli,يوسف بلايلي,10,FW,true
+mc-alger,Naïdji,Zakaria Naïdji,زكريا نايجي,9,FW,true
+cr-belouizdad,Merbah,Gaya Merbah,قايا مرباح,1,GK,true
+cr-belouizdad,Bouchar,Sofiane Bouchar,سفيان بوشار,4,DF,true
+cr-belouizdad,Keddad,Chouaib Keddad,شعيب قداد,5,DF,true
+cr-belouizdad,Selmi,Housseyn Selmi,حسين سالمي,6,MF,true
+cr-belouizdad,Belkhir,Mohamed Islam Belkhir,محمد إسلام بلخير,7,FW,true
+cr-belouizdad,Koukpo,Marcelin Koukpo,مارسلين كوكبو,9,FW,true
+js-kabylie,Benbot,Oussama Benbot,أسامة بن بوط,1,GK,true
+js-kabylie,Halaïmia,Mohamed Réda Halaïmia,محمد رضا حلايمية,20,DF,true
+js-kabylie,Saâdou,Nabil Saâdou,نبيل سعدو,4,DF,true
+js-kabylie,Boukhanchouche,Juba Boukhanchouche,جوبا بوخنشوش,8,MF,true
+js-kabylie,Bensayah,Rédha Bensayah,رضا بن صايح,7,FW,true
+js-kabylie,Hamroune,Rezki Hamroune,رزقي حمرون,11,FW,true
+usm-alger,Guendouz,Alexis Guendouz,أليكسيس قندوز,1,GK,true
+usm-alger,Radouani,Saâdi Radouani,سعدي رضواني,2,DF,true
+usm-alger,Belaïd,Zineddine Belaïd,زين الدين بلعيد,4,DF,true
+usm-alger,Chita,Oussama Chita,أسامة شيتة,6,MF,true
+usm-alger,Bousseliou,Khaled Bousseliou,خالد بوسليو,8,MF,true
+usm-alger,Mahious,Aymen Mahious,أيمن ماحيوس,9,FW,true
+cs-constantine,Bouhalfaya,Zakaria Bouhalfaya,زكرياء بوحلفاية,,GK,true
+cs-constantine,Benayada,Houcine Benayada,حسين بن عيادة,,DF,true
+cs-constantine,Chahrour,Islam Chahrour,إسلام شحرور,,DF,true
+cs-constantine,Debbih,Chouaib Debbih,شعيب دبيح,,MF,true
+cs-constantine,Dib,Brahim Dib,إبراهيم ديب,,MF,true
+cs-constantine,Abid,Lamine Abid,لامين عبيد,9,FW,true
+es-setif,Khedairia,Sofiane Khedairia,سفيان خذايرية,1,GK,true
+es-setif,Kenniche,Riad Kenniche,رياض كنيش,5,DF,true
+es-setif,Draoui,Zakaria Draoui,زكرياء دراوي,6,MF,true
+es-setif,Djahnit,Akram Djahnit,أكرم جحنيط,10,MF,true
+es-setif,Kendouci,Ahmed Kendouci,أحمد قندوسي,8,MF,true
+es-setif,Ghacha,Houssam Ghacha,حسام غشة,11,FW,true
+paradou-ac,Moussaoui,Toufik Moussaoui,توفيق موساوي,30,GK,true
+paradou-ac,Mouali,Hamza Mouali,حمزة موالي,3,DF,true
+paradou-ac,Bouzok,Yousri Bouzok,يسري بوزوق,7,MF,true
+paradou-ac,Boulbina,Adil Boulbina,عادل بولبينة,10,FW,true
+js-saoura,Saidi,Zakaria Saidi,زكرياء سعيدي,,GK,true
+js-saoura,Aït Ouamar,Hamza Aït Ouamar,حمزة آيت وعمر,8,MF,true
+js-saoura,Messaoudi,Billel Messaoudi,بلال مسعودي,9,FW,true
+mc-oran,Lamara,Nabil Lamara,نبيل لعمارة,4,DF,true
+mc-oran,Mehdi,Kacem Mehdi,قاسم مهدي,10,MF,true
+mc-oran,Nekkache,Hicham Nekkache,هشام نقاش,9,FW,true
+usm-khenchela,Djerrar,Adel Djerrar,عادل جرار,8,MF,true
+usm-khenchela,Zerdoum,Redouane Zerdoum,رضوان زردوم,10,MF,true
+usm-khenchela,Bensaha,Bilel Bensaha,بلال بن ساحة,7,FW,true
+aso-chlef,Belkheir,Abdennour Belkheir,عبد النور بلخير,10,MF,true
+aso-chlef,Morsli,Ibrahim Morsli,إبراهيم مرسلي,9,FW,true
