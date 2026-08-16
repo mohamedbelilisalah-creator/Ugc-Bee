@@ -72,8 +72,7 @@ Si la carte ne rend pas, rien d'autre ne compte.
 
 ## Déploiement (Vercel)
 
-Ce projet vit dans `dz-xi/` du repo — régler **Root Directory** sur `dz-xi`
-dans les settings Vercel. Renseigner `NEXT_PUBLIC_SUPABASE_URL`,
+Importer le repo tel quel (l'app vit à la racine). Renseigner `NEXT_PUBLIC_SUPABASE_URL`,
 `SUPABASE_SERVICE_ROLE_KEY` et `NEXT_PUBLIC_SITE_URL` (domaine de prod).
 
 ## État vs. brief
